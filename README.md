@@ -1,3 +1,5 @@
+
+
 # GNAS-LLM
 The code of paper'[Graph Neural Architecture Search with Large Language Models](https://arxiv.org/abs/2310.01436)'
 
@@ -12,6 +14,8 @@ The code of paper'[Graph Neural Architecture Search with Large Language Models](
     conda create -n gnasllm python=3.8
     pip install -r requirements.txt
     ```
+
+- Replace the placeholder `key` variable in `example/main_AutoGEL.py` and `example/main_NAS_Bench_Graph.py` with your OpenAI API key before running the examples.
 
 - The directory structure should be:
 ```
